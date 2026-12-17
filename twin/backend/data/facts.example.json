@@ -1,0 +1,9 @@
+{
+  "full_name": "Jordan Example",
+  "name": "Jordan",
+  "current_role": "Security Analyst",
+  "location": "United States",
+  "email": "jordan@example.com",
+  "specialties": ["Threat Intelligence", "Python"],
+  "education": [{"degree": "B.S. Cybersecurity", "institution": "Example University", "year": "2025"}]
+}

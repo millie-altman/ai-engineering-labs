@@ -1,0 +1,28 @@
+# Secrets
+.env*
+!.env.example
+
+# Cloud deployment
+.vercel/
+.terraform/
+*.tfstate*
+*.tfvars
+*.pem
+
+# Dependencies and builds
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.pyc
+*.log
+
+# Personal profile, saved chats and build output
+backend/data/*
+!backend/data/*.example.*
+memory/
+lambda-package/
+lambda-deployment.zip
