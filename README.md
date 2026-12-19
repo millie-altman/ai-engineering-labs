@@ -1,5 +1,7 @@
 # AI Engineering Labs
 
+> 📖 **Write-up on Cyber Grad Chronicles:** [AI Engineering Labs: Course Projects and Security Notes](https://cybergradchronicles.com/research/ai-engineering-labs)
+
 Projects I built while taking Ed Donner's AI courses on Udemy. They follow the course exercises, so the original designs are his.
 
 | Project | What it does | Main tools |
